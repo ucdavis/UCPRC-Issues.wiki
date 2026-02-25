@@ -3,6 +3,8 @@ This page explains how to get started on testing the SPF app. It covers:
 * Use of Email addresses variants for different roles
 * Items to test
 
+# # Note: anything posted here can be accessed by the general public 
+
 # Access to the issue tracking system
 The SPF App issue tracking system makes use of the GitHub built-in feature for tracking software development issues. The link to the issues is here: [UCPRC App Issue Tracking System](https://github.com/ucdavis/UCPRC-Issues/issues).
 
