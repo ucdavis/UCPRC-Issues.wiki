@@ -17,7 +17,13 @@ This will automatically add the "app/SPF" label to the issue and the issue will 
 You should be able to see the new issue on the issue list right away. By default the list is is only showing the issues are are still "Open". To see the ones that has been closed, click the "Close" button (see below):
 <img alt="image" src="https://github.com/user-attachments/assets/3af61070-f2d8-442b-b4dd-e163a5ac277a" />
 
+# Use of Email addresses variants for different roles
+To facilitate testing the SPF App functions under different roles, one will need at least three accounts. Each account are tied to an email address. You can set them up as follows:
+* A regular account, that has permission to create projects and assign RE, e.g., Joe@dot.ca.gov
+* An account for acting as an RE, e.g., Joe+RE@dot.ca.gov
+* An account for acting as a contractor, e.g., Joe+Contractor@dot.ca.gov
 
+Note that all three variants of email addresses are valid per the standard Email protocol. Please sign up using the regular account and we will replicate the other two accounts for you.
 
 * Setting up GitHub account
 * Link to the issue tracking system
