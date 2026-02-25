@@ -14,7 +14,7 @@ The tracking system is meant for all apps developed by UCPRC for Caltrans. After
 
 This will automatically add the "app/SPF" label to the issue and the issue will start with [SPF] in the title, please do not remove the [SPF] in the titles. Follow the instruction on the new dialog to finish submitting the issue.
 
-You should be able to see the new issue on the issue list right away. By default the list is filtered for Once it is closed, you will need to 
+You should be able to see the new issue on the issue list right away. By default the list is is only showing the issues are are still "Open". To see the ones that has been closed, click the "Close" button.
 
 
 * Setting up GitHub account
