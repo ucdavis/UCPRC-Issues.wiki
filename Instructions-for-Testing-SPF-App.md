@@ -12,7 +12,9 @@ To access the tracking system, please register an account on GitHub, which offer
 The tracking system is meant for all apps developed by UCPRC for Caltrans. After clicking the "New Issue" button, a dialog will pop up and ask you to pick the issue category. Choose "SPF" as shown below:
 <img alt="image" src="https://github.com/user-attachments/assets/d1c76117-926a-4eb9-acdd-1b4e05ebbc87" />
 
-This will automatically add the "app/SPF" label to the issue and the issue will start with [SPF] in the title, please do not remove the [SPF] in the titles.
+This will automatically add the "app/SPF" label to the issue and the issue will start with [SPF] in the title, please do not remove the [SPF] in the titles. Follow the instruction on the new dialog to finish submitting the issue.
+
+You should be able to see the new issue on the 
 
 
 * Setting up GitHub account
