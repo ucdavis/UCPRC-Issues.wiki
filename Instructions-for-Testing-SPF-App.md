@@ -25,7 +25,6 @@ To facilitate testing the SPF App functions under different roles, one will need
 
 Note that all three variants of email addresses are valid per the standard Email protocol. Please sign up using the regular account and we will replicate the other two accounts for you.
 
-* Setting up GitHub account
-* Link to the issue tracking system
-* How to create a new issue
-* 
+# Suggested Initial Testing
+The default landing pages for the SPF app is the project list. This list changes depending your role.
+## Importing 
