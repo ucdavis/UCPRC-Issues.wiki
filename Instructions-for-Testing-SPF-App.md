@@ -40,4 +40,4 @@ The project name will be set to the file name of the Excel file. The QC plan is 
 
 **Note 2: When the QFqcis do not match between SPF App and Excel sheet, check whether the upper and lower limits matches**
 
-**Note 3: Importing the same Excel file (even by different users) will overwrite the existing project so there will only be one left. **
+**Note 3: Importing the same Excel file (even by different users) will overwrite the existing project so there will only be one left.**
