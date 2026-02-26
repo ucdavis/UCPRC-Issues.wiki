@@ -36,5 +36,8 @@ This is a two step process:
 
 The project name will be set to the file name of the Excel file. The QC plan is a fake one. The data in JMF, QC, Verification, and Payment Adjustment are all imported from the Excel file.
 
-**Note 1: Step 2 requires ** 
+**Note 1: Step 2 requires a regular Caltrans account (i.e., not RE or Contractor)** 
+
 **Note 2: When the QFqcis do not match between SPF App and Excel sheet, check whether the upper and lower limits matches**
+
+**Note 3: Importing the same Excel file (even by different users) will overwrite the existing project so there will only be one left. **
