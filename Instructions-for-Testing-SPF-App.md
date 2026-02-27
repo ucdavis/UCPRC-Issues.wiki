@@ -31,7 +31,7 @@ Note that all three variants of email addresses are valid per the standard Email
 The default landing pages for the SPF app is the project list. This list changes depending your role.
 ## Importing Pilot Project Excel Data
 This is a two step process: 
-1. Reading the Excel file, and 
+1. Upload the Excel file, and 
 2. Using the data to create a project with QC plan, JMF, a lot with QC and Verification data as well as Payment Adjustment.
 
 The project name will be set to the file name of the Excel file. The QC plan is a fake one. The data in JMF, QC, Verification, and Payment Adjustment are all imported from the Excel file.
