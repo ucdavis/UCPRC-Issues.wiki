@@ -36,9 +36,13 @@ This is a two step process:
 
 To do Step 1, click the "Choose File" button to select the file, and then click the "Upload Pilot Projects" button to upload the file (see below):
 <img alt="image" src="https://github.com/user-attachments/assets/390517c2-a1d6-421d-a8ae-334f6b7a3672" />
- 
 
-The project name will be set to the file name of the Excel file. The QC plan is a fake one. The data in JMF, QC, Verification, and Payment Adjustment are all imported from the Excel file.
+The SPF App will then extract all the data in the uploaded Excel File, and provide a summary of the content in the file (see below):
+<img alt="image" src="https://github.com/user-attachments/assets/abeed562-5a7a-4464-a3ed-02bcdafcf992" />
+
+To do Step 2, click the "Create Project" button. This will either create a new project or overwrite the project with the same name as the Excel file name. The SPF App then will be redirected to the project page of the newly imported project.
+
+The QC plan is a fake one. The data in JMF, QC, Verification, and Payment Adjustment are all imported from the Excel file.
 
 **Note 1: Step 2 requires a regular Caltrans account (i.e., not RE or Contractor)** 
 
