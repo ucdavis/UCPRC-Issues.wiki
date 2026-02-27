@@ -34,6 +34,10 @@ This is a two step process:
 1. Upload the Excel file, and 
 2. Using the data to create a project with QC plan, JMF, a lot with QC and Verification data as well as Payment Adjustment.
 
+To do Step 1, click the "Choose File" button to select the file, and then click the "Upload Pilot Projects" button to upload the file (see below):
+<img alt="image" src="https://github.com/user-attachments/assets/390517c2-a1d6-421d-a8ae-334f6b7a3672" />
+ 
+
 The project name will be set to the file name of the Excel file. The QC plan is a fake one. The data in JMF, QC, Verification, and Payment Adjustment are all imported from the Excel file.
 
 **Note 1: Step 2 requires a regular Caltrans account (i.e., not RE or Contractor)** 
