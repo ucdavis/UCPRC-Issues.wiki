@@ -29,7 +29,11 @@ Note that all three variants of email addresses are valid per the standard Email
 
 # Suggested Initial Testing
 The default landing pages for the SPF app is the project list. This list changes depending your role.
+
 ## Importing Pilot Project Excel Data
+
+Note that you need to log in under your **regular Caltrans account** (i.e., not RE or Contractor). 
+
 This is a two step process: 
 1. Upload the Excel file, and 
 2. Using the data to create a project with QC plan, JMF, a lot with QC and Verification data as well as Payment Adjustment.
@@ -44,8 +48,6 @@ To do Step 2, click the "Create Project" button. This will either create a new p
 
 The QC plan is a fake one. The data in JMF, QC, Verification, and Payment Adjustment are all imported from the Excel file.
 
-**Note 1: Step 2 requires a regular Caltrans account (i.e., not RE or Contractor)** 
+**Note 1: When the QFqcis do not match between SPF App and Excel sheet, check whether the upper and lower limits matches**
 
-**Note 2: When the QFqcis do not match between SPF App and Excel sheet, check whether the upper and lower limits matches**
-
-**Note 3: Importing the same Excel file (even by different users) will overwrite the existing project so there will only be one left.**
+**Note 2: Importing the same Excel file (even by different users) will overwrite the existing project so there will only be one left.**
