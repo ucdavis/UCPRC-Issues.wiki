@@ -28,16 +28,16 @@ To facilitate testing the SPF App functions under different roles, one will need
 Note that all three variants of email addresses are valid per the standard Email protocol. Please sign up using the regular account and we will replicate the other two accounts for you.
 
 To act as an RE for a project, you need to assign your RE account to a given project. This is done by logging in using the regular account, then click the "User Management" link:
-<img width="1299" height="697" alt="image" src="https://github.com/user-attachments/assets/6e556ff0-67b0-4bd6-ad19-04cccf87db9c" />
+<img alt="image" src="https://github.com/user-attachments/assets/6e556ff0-67b0-4bd6-ad19-04cccf87db9c" />
 
 Which takes you to the page for managing user permissions where you can assign RE roles to any given account by clicking the "Manage Permissions" link next the your RE account:
-<img width="926" height="529" alt="image" src="https://github.com/user-attachments/assets/8bcfe47b-0d1c-46fb-a7e6-d007ae380cfa" />
+<img alt="image" src="https://github.com/user-attachments/assets/8bcfe47b-0d1c-46fb-a7e6-d007ae380cfa" />
 
 Which takes you to the page where you can pick the projects for the RE account to work on:
-<img width="1803" height="962" alt="image" src="https://github.com/user-attachments/assets/8665fa5f-cb4a-4583-9c49-327b1e829b3a" />
+<img alt="image" src="https://github.com/user-attachments/assets/8665fa5f-cb4a-4583-9c49-327b1e829b3a" />
 
 Then log in to the SPF app using the RE account, you should only see the projects that you are acting as RE. Click the "Edit" link next the project and find the "Assigned Contractors" section, which allows you to assign your contractor account as the contractor:
-<img width="1195" height="620" alt="image" src="https://github.com/user-attachments/assets/b43adf79-ca40-4ba8-9918-77c46bcd22f1" />
+<img alt="image" src="https://github.com/user-attachments/assets/b43adf79-ca40-4ba8-9918-77c46bcd22f1" />
 
 
 # Suggested Initial Testing
