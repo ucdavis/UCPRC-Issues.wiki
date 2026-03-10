@@ -6,7 +6,8 @@ This page explains how to get started on testing the SPF app. It covers:
 # Note: anything posted here is visible to the general public 
 
 # Access to the issue tracking system
-The SPF App issue tracking system makes use of the GitHub built-in feature for tracking software development issues. The link to the issues is here: [UCPRC App Issue Tracking System](https://github.com/ucdavis/UCPRC-Issues/issues).
+The SPF App issue tracking system makes use of the GitHub built-in feature for tracking software development issues. The link to the issues is here: 
+[UCPRC SPF App Open Issues](https://github.com/ucdavis/UCPRC-Issues/issues?q=is%3Aissue%20state%3Aopen%20label%3Aapp%2FSPF). This is part of the larger repository for tracking issues for all apps developed by UCPRC ([UCPRC App Issue Tracking System](https://github.com/ucdavis/UCPRC-Issues/issues)). 
 
 To access the tracking system, please register an account on GitHub, which offers free options. Email us your account handle so that we can grant access for creating issues for your account.
 
