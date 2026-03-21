@@ -1,6 +1,7 @@
 This page explains how to get started on testing the SPF app. It covers:
 * Access to the issue tracking system
 * Use of Email addresses variants for different roles
+* URL for the SPF app
 * Items to test
 
 # Note: anything posted here is visible to the general public 
@@ -40,6 +41,13 @@ Which takes you to the page where you can pick the projects for the RE account t
 Then log in to the SPF app using the RE account, you should only see the projects that you are acting as RE. Click the "Edit" link next the project and find the "Assigned Contractors" section, which allows you to assign your contractor account as the contractor:
 <img alt="image" src="https://github.com/user-attachments/assets/b43adf79-ca40-4ba8-9918-77c46bcd22f1" />
 
+# URL for the SPF app
+
+Currently SPF app is in testing stage. You can access it here:
+
+https://ucprc.ucdavis.edu/spf
+
+This URL is intended for the final production release. So in the future the URL for the testing will be moved and we will keep you posted.
 
 # Suggested Initial Testing
 The default landing pages for the SPF app is the project list. This list changes depending your role.
