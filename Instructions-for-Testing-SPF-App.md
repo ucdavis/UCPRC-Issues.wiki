@@ -1,10 +1,18 @@
 This page explains how to get started on testing the SPF app. It covers:
+* [Link to the SPF app](#link-for-the-spf-app)
 * Access to the issue tracking system
 * Use of Email addresses variants for different roles
-* [Link for the SPF app](#link-for-the-spf-app)
 * [Items to test](#suggested-initial-testing)
 
 # Note: anything posted here is visible to the general public 
+
+## Link to the SPF app
+
+Currently SPF app is in testing stage. You can access it here:
+
+https://ucprc.ucdavis.edu/spf
+
+This URL is intended for the final production release. So in the future the URL for the testing will be moved and we will keep you posted.
 
 # Access to the issue tracking system
 The SPF App issue tracking system makes use of the GitHub built-in feature for tracking software development issues. The link to the issues is here: 
@@ -27,7 +35,7 @@ To facilitate testing the SPF App functions under different roles, one will need
 * An account for acting as an RE, e.g., Joe+RE@dot.ca.gov
 * An account for acting as a contractor, e.g., Joe+Contractor@dot.ca.gov
 
-Note that all three variants of email addresses are valid per the standard Email protocol. Please sign up using the regular account and we will replicate the other two accounts for you.
+Note that all three variants of email addresses are valid aliases for Joe@dot.ca.gov per the standard Email protocol. Please sign up using the regular account and we will replicate the other two accounts for you.
 
 To act as an RE for a project, you need to assign your RE account to a given project. This is done by logging in using the regular account, then click the "User Management" link:
 <img alt="image" src="https://github.com/user-attachments/assets/6e556ff0-67b0-4bd6-ad19-04cccf87db9c" />
@@ -40,14 +48,6 @@ Which takes you to the page where you can pick the projects for the RE account t
 
 Then log in to the SPF app using the RE account, you should only see the projects that you are acting as RE. Click the "Edit" link next the project and find the "Assigned Contractors" section, which allows you to assign your contractor account as the contractor:
 <img alt="image" src="https://github.com/user-attachments/assets/b43adf79-ca40-4ba8-9918-77c46bcd22f1" />
-
-## Link for the SPF app
-
-Currently SPF app is in testing stage. You can access it here:
-
-https://ucprc.ucdavis.edu/spf
-
-This URL is intended for the final production release. So in the future the URL for the testing will be moved and we will keep you posted.
 
 # Suggested Initial Testing
 The default landing pages for the SPF app is the project list. This list changes depending your role.
