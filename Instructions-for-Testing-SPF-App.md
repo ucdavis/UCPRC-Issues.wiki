@@ -35,7 +35,7 @@ To facilitate testing the SPF App functions under different roles, one will need
 * An account for acting as an RE, e.g., Joe+RE@dot.ca.gov
 * An account for acting as a contractor, e.g., Joe+Contractor@dot.ca.gov
 
-Note that all three variants of email addresses are valid aliases for Joe@dot.ca.gov per the standard Email protocol. Please sign up using the regular account and we will replicate the other two accounts for you.
+Note that all three variants of email addresses are valid aliases for Joe@dot.ca.gov per the standard Email protocol. Please sign up using the regular account and we will replicate the other two accounts for you (you are more than welcome to create all three account on your own).
 
 To act as an RE for a project, you need to assign your RE account to a given project. This is done by logging in using the regular account, then click the "User Management" link:
 <img alt="image" src="https://github.com/user-attachments/assets/6e556ff0-67b0-4bd6-ad19-04cccf87db9c" />
