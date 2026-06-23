@@ -10,7 +10,7 @@ This page explains how to get started on testing the SPF app. It covers:
 
 Currently SPF app is in testing stage. You can access it here:
 
-https://ucprc.ucdavis.edu/spf
+https://dev.ucprc.ucdavis.edu/spf
 
 This URL is intended for the final production release. So in the future the URL for the testing will be moved and we will keep you posted.
 
