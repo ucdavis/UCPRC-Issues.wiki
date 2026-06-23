@@ -12,7 +12,7 @@ Currently SPF app is in testing stage. You can access it here:
 
 https://dev.ucprc.ucdavis.edu/spf
 
-This URL is intended for the final production release. So in the future the URL for the testing will be moved and we will keep you posted.
+This URL is intended for the testing. The production release has a different URL.
 
 # Access to the issue tracking system
 The SPF App issue tracking system makes use of the GitHub built-in feature for tracking software development issues. The link to the issues is here: 
